@@ -4,7 +4,7 @@ Emacs 3d consciousness theme directory — theme/asset registry component for Si
 
 ## Overview
 
-`SigmaOS-emacs-3d-consciousness-theme-directory` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-emacs-3d-consciousness-theme-directory` — Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
